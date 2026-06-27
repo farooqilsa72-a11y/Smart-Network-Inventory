@@ -1,0 +1,25 @@
+Smart-Network-Inventory/
+│
+├── app.py                 # Flask application
+├── scanner.py             # Network scanning logic
+├── database.py            # Database connection
+├── models.py              # SQLAlchemy models
+├── config.py
+├── requirements.txt
+│
+├── templates/
+│   ├── index.html
+│   ├── devices.html
+│   └── device.html
+│
+├── static/
+│   ├── style.css
+│   └── app.js
+│
+├── reports/
+├── utils/
+│   ├── vendor_lookup.py
+│   ├── ping.py
+│   └── export.py
+│
+└── README.md
